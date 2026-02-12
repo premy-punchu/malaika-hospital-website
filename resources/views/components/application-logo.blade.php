@@ -1,0 +1,1 @@
+<img src="{{asset('assets/img/favicon.png')}}" alt="" style="width: 55px;height: 55px;">
